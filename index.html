@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Валідація та Інтерактивна таблиця</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="main-wrapper">
+    <div class="form-container">
+        <h2>Форма для заповнення</h2>
+        <form id="dataForm">
+            <div class="form-group">
+                <label for="fullName">ПІБ:</label>
+                <input type="text" id="fullName" name="fullName" placeholder="Прізвище І.Б.">
+            </div>
+            <div class="form-group">
+                <label for="group">Група:</label>
+                <input type="text" id="group" name="group" placeholder="ТТ-ЧЧ">
+            </div>
+            <div class="form-group">
+                <label for="variant">Варіант:</label>
+                <input type="text" id="variant" name="variant" placeholder="ЧЧ">
+            </div>
+            <div class="form-group">
+                <label for="phone">Телефон:</label>
+                <input type="text" id="phone" name="phone" placeholder="(ЧЧЧ)-ЧЧЧ-ЧЧ-ЧЧ">
+            </div>
+            <div class="form-group">
+                <label for="idCard">ID-card:</label>
+                <input type="text" id="idCard" name="idCard" placeholder="ТТ №ЧЧЧЧЧЧ">
+            </div>
+            <button type="submit">Підтвердити</button>
+        </form>
+    </div>
+
+    <div class="results-container">
+        <h2>Введені дані</h2>
+        <div id="results-output"></div>
+    </div>
+</div>
+
+<div class="table-task-container">
+    <h2>Інтерактивна таблиця (Варіант 28)</h2>
+    <div class="color-picker-container">
+        <label for="colorPicker">Оберіть колір для кліку:</label>
+        <input type="color" id="colorPicker" value="#ff6347">
+    </div>
+    <div id="table-container"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
